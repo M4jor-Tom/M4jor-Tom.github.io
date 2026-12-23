@@ -12,7 +12,7 @@
     "test": "npm run build && node --test scripts/*.test.mjs"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.7",
+    "@11ty/eleventy": "3.2.0",
     "puppeteer-core": "25.14.0"
   }
 }
